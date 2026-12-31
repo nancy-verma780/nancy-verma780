@@ -150,10 +150,11 @@ print(nancy.greet())
 ###
 
 
-<!-- <p>
+<p>
 
-[![Nancy's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=nancy-verma780&bg_color=ffffff00&color=58A6FF&line=00C896&point=F78166&area=true&hide_border=true)](https://github.com/nancy-verma780)
-</p> -->
+
+[![Nancy's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=nancy-verma780&bg_color=0d1117&color=2dd4bf&line=14b8a6&point=5eead4&area=true&hide_border=true&custom_title=Nancy's%20GitHub%20Contribution%20Graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
+</p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nancy-verma780/nancy-verma780/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nancy-verma780/nancy-verma780/output/github-snake.svg">
